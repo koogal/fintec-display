@@ -1,0 +1,57 @@
+/* static/css/style.css */
+
+body {
+    margin: 0; padding: 0; height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-color: #000;
+    transition: background-image 2s ease-in-out;
+    font-family: 'Helvetica', sans-serif;
+    color: white;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    overflow: hidden;
+}
+
+#clock {
+    font-size: 80px; font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    margin-bottom: 20px;
+}
+
+/* すりガラスパネル */
+.glass-panel {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    width: 80%; max-width: 1200px; height: 500px;
+    padding: 40px; box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    position: relative;
+}
+
+.page {
+    display: none;
+    height: 100%;
+    animation: fadeIn 1s;
+}
+.page.active { display: block; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* 金融ページのデザイン */
+h2 { text-align: center; font-size: 32px; margin-top: 0; border-bottom: 1px solid #555; padding-bottom: 10px;}
+.stock-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    color: #00FF00; font-size: 24px; margin-top: 30px;
+}
+.fx-info { text-align: center; font-size: 28px; margin-top: 40px; color: white; }
+
+/* 生活情報ページのデザイン */
+.life-section { font-size: 24px; margin-bottom: 30px; line-height: 1.6; }
+.news-list { list-style: none; padding: 0; }
+.news-list li::before { content: "・"; }
+.sys-warn { color: #FFCC00; }
+.sys-danger { color: #FF4444; }
